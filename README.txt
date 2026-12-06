@@ -1,0 +1,2 @@
+Simple Tip v1.0 — free static web app
+Deploy all files in this folder together to an HTTPS static host (for example GitHub Pages, using a free public repository). No build step or dependencies. On iPhone open the published URL in Safari, Share, Add to Home Screen. On Android open in Chrome, menu, Add to Home screen or Install app. Open online first and allow the service worker to cache the files before testing airplane mode. The displayed bill plus tip excludes tax. No data is sent by the app. Hosting provider may keep ordinary access logs. Not tested on physical devices.
